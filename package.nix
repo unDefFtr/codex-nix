@@ -9,7 +9,7 @@
 }:
 
 let
-  version = "0.177.3";
+  version = "0.177.4";
   repo = "openai/codex";
 
   platformMap = {
@@ -20,10 +20,10 @@ let
   };
 
   hashes = {
-    "x86_64-unknown-linux-musl" = "06hr7v4dcylnqbn93a7fa9r8cl8vfk6fr1ky50vggki50lm3z65x";
-    "aarch64-unknown-linux-musl" = "1030fh1lix3shhk7wbw63lfd2sfr6zh7i6dcx5x67yccbilmknw8";
-    "x86_64-apple-darwin" = "1x5yvi5bfgjz4mxhx5ssf9g5brgpz5l0mqcxg44fjakvi2afr981";
-    "aarch64-apple-darwin" = "0d5sf15yw99dnlsb3nc6i4p88w2hbp3pnghhc30m2gksajdamc7n";
+    "x86_64-unknown-linux-musl" = "0b6jcdz0gnv6v2mx4x6iipwd36z90lvs6b86g7jqaby4axfr6zyf";
+    "aarch64-unknown-linux-musl" = "1zzy3gqamihh3bcliivaf9mmcf444pkvl6h50ih9s6j258r464hr";
+    "x86_64-apple-darwin" = "178k3ajvkv52pln293bamp3qfnn5lwlrmsmlndwlqa8b085l07ly";
+    "aarch64-apple-darwin" = "1w9q0fpxsczx6anfb64892pansc5psixss4wccrgcvrhpxjyqhry";
   };
 
   platform = platformMap.${stdenv.hostPlatform.system}
